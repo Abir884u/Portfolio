@@ -41,23 +41,28 @@ Preferred communication style: Simple, everyday language.
 4. **Theme System**: CSS custom properties for light/dark themes
 
 ### Backend Components
-1. **Contact API**: RESTful endpoint for contact form submissions with Zod validation
-2. **User Management**: Basic user schema and storage interface (in-memory fallback)
-3. **Express Middleware**: Request logging, error handling, and body parsing
-4. **Vite Integration**: Development server integration for seamless full-stack development
+1. **Contact API**: RESTful endpoint for contact form submissions with database persistence
+2. **Projects API**: CRUD operations for portfolio projects with featured project filtering
+3. **Database Storage**: PostgreSQL-based storage replacing in-memory storage
+4. **User Management**: Basic user schema and storage interface
+5. **Express Middleware**: Request logging, error handling, and body parsing
+6. **Vite Integration**: Development server integration for seamless full-stack development
 
 ### Database Schema
 - **Users Table**: Basic user management with username/password fields
+- **Contacts Table**: Stores contact form submissions with name, email, subject, message, and timestamp
+- **Projects Table**: Portfolio project data with title, description, technologies array, images, URLs, and featured status
 - **PostgreSQL**: Production database with connection pooling via Neon
 - **Drizzle ORM**: Type-safe database interactions with automatic schema generation
 
 ## Data Flow
 
-1. **Client Requests**: React components make API calls using TanStack Query
-2. **Form Submission**: Contact forms validated client-side with React Hook Form and server-side with Zod
-3. **API Layer**: Express routes handle business logic and data validation
-4. **Database Operations**: Drizzle ORM manages PostgreSQL interactions
+1. **Client Requests**: React components make API calls using fetch API and TanStack Query
+2. **Form Submission**: Contact forms validated client-side and server-side with Zod, then stored in PostgreSQL
+3. **API Layer**: Express routes handle business logic, data validation, and database operations
+4. **Database Operations**: Drizzle ORM manages PostgreSQL interactions with type-safe queries
 5. **Response Handling**: Standardized JSON responses with proper error handling
+6. **Data Persistence**: All contact submissions and project data stored in PostgreSQL database
 
 ## External Dependencies
 
