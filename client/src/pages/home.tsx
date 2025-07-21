@@ -263,7 +263,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="flex-shrink-0">
-              <span className="text-xl font-bold text-primary">Istiak Abir</span>
+              <span className="text-xl font-bold text-primary">@istiakar2001</span>
             </div>
             
             {/* Desktop Navigation */}
@@ -334,6 +334,9 @@ export default function Home() {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
                 Hi, I'm <span className="text-gradient">Istiak Abir</span>
               </h1>
+              <div className="mb-4">
+                <span className="text-primary font-mono text-lg">@istiakar2001</span>
+              </div>
               <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
                 Passionate Full Stack Developer with expertise in modern web technologies. 
                 I build scalable applications and solve complex problems with clean, efficient code.
@@ -682,7 +685,7 @@ export default function Home() {
                   </div>
                   <div>
                     <p className="text-slate-300 text-sm">Email</p>
-                    <p className="text-white font-medium">istiak.abir@email.com</p>
+                    <p className="text-white font-medium">istiakar2001@gmail.com</p>
                   </div>
                 </div>
                 
@@ -708,12 +711,16 @@ export default function Home() {
               </div>
               
               <div className="flex space-x-4 mt-8">
-                <Button variant="ghost" size="icon" className="glass text-white hover:text-primary">
-                  <Linkedin />
-                </Button>
-                <Button variant="ghost" size="icon" className="glass text-white hover:text-primary">
-                  <Github />
-                </Button>
+                <a href="https://linkedin.com/in/istiakar2001" target="_blank" rel="noopener noreferrer">
+                  <Button variant="ghost" size="icon" className="glass text-white hover:text-primary">
+                    <Linkedin />
+                  </Button>
+                </a>
+                <a href="https://github.com/istiakar2001" target="_blank" rel="noopener noreferrer">
+                  <Button variant="ghost" size="icon" className="glass text-white hover:text-primary">
+                    <Github />
+                  </Button>
+                </a>
               </div>
             </div>
             
@@ -777,11 +784,48 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-foreground text-background py-8">
+      <footer className="bg-foreground text-background py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <p className="text-muted">
-              © 2024 Istiak Abir. All rights reserved. | Built with passion and modern web technologies
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div>
+              <h3 className="text-xl font-bold mb-4">@istiakar2001</h3>
+              <p className="text-muted-foreground">
+                Full Stack Developer passionate about building scalable web applications with modern technologies.
+              </p>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Quick Links</h4>
+              <ul className="space-y-2">
+                <li><button onClick={() => scrollToSection('about')} className="text-muted-foreground hover:text-primary transition-colors">About</button></li>
+                <li><button onClick={() => scrollToSection('skills')} className="text-muted-foreground hover:text-primary transition-colors">Skills</button></li>
+                <li><button onClick={() => scrollToSection('projects')} className="text-muted-foreground hover:text-primary transition-colors">Projects</button></li>
+                <li><button onClick={() => scrollToSection('contact')} className="text-muted-foreground hover:text-primary transition-colors">Contact</button></li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Connect</h4>
+              <div className="flex space-x-4">
+                <a href="https://github.com/istiakar2001" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                  <Github className="w-5 h-5" />
+                </a>
+                <a href="https://linkedin.com/in/istiakar2001" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                  <Linkedin className="w-5 h-5" />
+                </a>
+              </div>
+              <div className="mt-4">
+                <p className="text-sm text-muted-foreground font-mono">
+                  istiakar2001.portfolio.dev
+                </p>
+              </div>
+            </div>
+          </div>
+          <Separator className="mb-6" />
+          <div className="flex flex-col md:flex-row justify-between items-center">
+            <p className="text-muted-foreground text-sm">
+              © 2024 Istiak Abir (@istiakar2001). All rights reserved.
+            </p>
+            <p className="text-muted-foreground text-sm mt-2 md:mt-0">
+              Built with React, TypeScript & PostgreSQL
             </p>
           </div>
         </div>
