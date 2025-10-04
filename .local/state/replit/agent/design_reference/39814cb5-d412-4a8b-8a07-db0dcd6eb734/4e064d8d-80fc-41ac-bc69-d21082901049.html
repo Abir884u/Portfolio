@@ -1,0 +1,1553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Istiak Abir - Software Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#2563eb',
+                        'secondary': '#1e293b',
+                        'accent': '#06b6d4',
+                    },
+                    animation: {
+                        'typing': 'typing 3.5s steps(30, end), blink-caret .75s step-end infinite',
+                        'fade-in': 'fadeIn 0.6s ease-in',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                    },
+                    keyframes: {
+                        typing: {
+                            'from': { width: '0' },
+                            'to': { width: '100%' }
+                        },
+                        'blink-caret': {
+                            'from, to': { 'border-color': 'transparent' },
+                            '50%': { 'border-color': '#2563eb' }
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-inter bg-slate-50 text-slate-700 overflow-x-hidden">
+    <!-- @COMPONENT: Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm border-b border-slate-200 z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex items-center justify-between h-16">
+                <div class="font-bold text-xl text-secondary">
+                    <span class="text-primary">Istiak</span> Abir
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-slate-600 hover:text-primary transition-colors duration-200">Home</a>
+                    <a href="#about" class="nav-link text-slate-600 hover:text-primary transition-colors duration-200">About</a>
+                    <a href="#skills" class="nav-link text-slate-600 hover:text-primary transition-colors duration-200">Skills</a>
+                    <a href="#projects" class="nav-link text-slate-600 hover:text-primary transition-colors duration-200">Projects</a>
+                    <a href="#achievements" class="nav-link text-slate-600 hover:text-primary transition-colors duration-200">Achievements</a>
+                    <a href="#contact" class="nav-link text-slate-600 hover:text-primary transition-colors duration-200">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-slate-600 hover:text-primary" id="mobile-menu-btn">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="md:hidden bg-white border-t border-slate-200 hidden" id="mobile-menu">
+            <div class="px-6 py-4 space-y-3">
+                <a href="#home" class="block text-slate-600 hover:text-primary transition-colors duration-200">Home</a>
+                <a href="#about" class="block text-slate-600 hover:text-primary transition-colors duration-200">About</a>
+                <a href="#skills" class="block text-slate-600 hover:text-primary transition-colors duration-200">Skills</a>
+                <a href="#projects" class="block text-slate-600 hover:text-primary transition-colors duration-200">Projects</a>
+                <a href="#achievements" class="block text-slate-600 hover:text-primary transition-colors duration-200">Achievements</a>
+                <a href="#contact" class="block text-slate-600 hover:text-primary transition-colors duration-200">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center px-6 pt-16">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="animate-slide-up">
+                    <h1 class="text-4xl md:text-6xl font-bold text-secondary mb-6">
+                        Hi, I'm <span class="text-primary">Istiak Abir</span>
+                    </h1>
+                    <div class="text-xl md:text-2xl text-slate-600 mb-8 h-8 overflow-hidden">
+                        <span class="inline-block border-r-2 border-primary animate-typing whitespace-nowrap">
+                            Full-Stack Developer & Problem Solver
+                        </span>
+                    </div>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        Passionate software developer with expertise in web technologies, database programming, 
+                        and competitive programming. I love creating innovative solutions and turning ideas into reality.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#projects" class="inline-flex items-center px-6 py-3 bg-primary text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 shadow-lg hover:shadow-xl">
+                            <i class="fas fa-code mr-2"></i>
+                            View My Work
+                        </a>
+                        <a href="#contact" class="inline-flex items-center px-6 py-3 border-2 border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-all duration-200">
+                            <i class="fas fa-envelope mr-2"></i>
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Profile Image -->
+                <div class="flex justify-center animate-fade-in">
+                    <div class="relative">
+                        <div class="w-80 h-80 rounded-full bg-gradient-to-br from-primary to-accent p-1">
+                            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAC0ALQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6MfDNLGy75KjPGQ4r7+S+2Wbsu4qRwXHJB9Cc19kVbisptK2yTKrFhgrj6YxwfpXyX4ptEh8UXkKKY0EyrtU54kIz+PSiSumdNKahVvbprbSx6dJjwH4M/e8P/k2r+bpxMFoAKACgAoAKACgD6voAOKAEYgdTj6mgDwK7vPO+K9vGDuEFkGJyMZJP+FdE3aKOmEXKEE+rs8D+IKCPx7qij7vmgn/vhKJj3PyOBu5ZJoU6fVJKnQ5j1w1fEHwXBo9gBj+H6VoGPlQGgAoAKACgAoAKACgD6voAKACgAoAKAPEPGT/ag/tG1jJSR4mX6cg/yr6i+H3i+HxdoA1CJVLLPJDgE/cZOvbrUNWZUq0Kk+aLunsfQ2lXf/IvN/tn+ldJ5ZyDaLqOqaPb6vpl1DdWs4LwyIeBjgiihBD0z6foAKACgAoAKACgD6voAKACgAoAKAPBviP8MNT8Sy6fpWm+IE0u+vLwx+ZJa+Y0TKrN1y4BHQdK+mPhz4K1P4d3+qy3nhyTS7WdlKOZY5pZJAO7eYASK48TRpVG1J69z7HJ8diaEfauDlyru1t7pXN3Xv8AkXW/2z/SsM0zTFDV8LYVKOlcpxmnX+peGrKC80vU7u0mhBjMcM2FZe3UcGmAx9F8baH4njnutIu5ZhGMvG8TI69t2CKv2NP22aLB1mMbj1VGOPwrPQ3jdXPkqyuZLfWrZGJ5uI+Ppuq7vucGp4F6v0Fzh8HLP3KVn9vt8+BoaDrsnhvxFJ4V8RL9j1uSFbKFpBtdZs/IQVyOAcZ44Ir6A8J6BqF7fySahqE15GqBfLZY0EZ9S2xSx+rGrVOLWhnPETUubRptaJa6dE7aL8/8zQm8tCQhw3qcZNWpWR06p3ehgGKzOAEOT9eP6VrcxOONTl8WwpSjKdRKUX0u1Zr5MpJpD+iGrFU9WrVwzpqxllOc5lk7+VUq9Kn34k4/d/zZ3vgXxNd+I4r27vsS+VdtBBB8oXywi5JA5yc4z7VT11PqfAx+IbnH3ZQS7v77n0R/WuOy6Hyi7t8z8GaOleLNR0e4m+1adqN1bP1zFIyqfyrq7O7t7uB5rSaNkLMFcoSCQOK8s92PaXUXwM8b6V8UdKu9L1j/jyuB5MqtNtyHzjOO4z0rur1bWGYzweM9Y8N6j48vrn/AEc6iFuvL3bCzKSN0YB5LcfUV60aEHT5bHDUjO8nzM++/PtAoB2gdPl6dO1LnI5OOLWe9ZIjZ+ApdLF8Q7N59Z0PTLuaKztLKNJpS7lFKu3OQo7L6VhCEnPmad2e3l2Y18OlShF9XeXWy2f8x5GqLqPFdfF60f0zJm3sFjJPFdf+/wBq6s59u6P6oT/s9OJp1k7K7WrvfRP9bCOCa7OYwnwctt7z6pb6haWsKgSI6HfIzKOMdCFJOawo0m7taWOM8dztTpq0kpzd9Etu/XR6lhJkjMLqcuhDDOOCK1U0jy5xi5Rkuh6W3xA0PcVfWI1wchfIb+lb/jfxHp8niqG5stZh1W0tZFmljRQoRlJyCc8gcmu2tisLTdOlJxa+Z5mT5bmeMhN14KMHotvx79DutPvZNQ8PaMirBJNNYWy+XK+VJMa45GME14rpsviXTPFWqeMYUvHsbudbp7O3JfZJJLKcsF6qpKgkdPSvWrThRVWcXpzHjRo4yp7GDalJaKzMjQfidY/EC0tNJ/4R9rCa1jaW3lH3eOQR7YrprVFhWnJbmd9PG046pOx7Jp+k+LItCsxoNxdtp+o6dDeR6gsjI5QFwQBzx05715xqfxI+J2i6RdWWreNtUQzTxw7B5LhsKR845G8fe4zXTKpTr1mo6KOhcJ1+SLsn+J6frHjzT/Bfwo8WaHpkVpqd/cSSyzm4dGUIByMA4yuRyeeKy/FX7V+lfDHxVqvhrVfCNxZ3ek3SqCsy7cyAHPGRySe9ZvETrUZRj8S1Ns5xGdU8fKnGNSVOTSUHGzcna7s9vTTT1PcbT4w2V54W1LxPp/h5tW0qwlEcqrIgbd6LHGO/qT0ry1vixN8X9bXQLhfEUPglbnTvNaIlbcCb5snnc3b1x71hiMNy8kuSLT1WaZBKgpSc4cz0fVJtJM9T+LPjjVPhT8TP+Ewj8Eal4SvbSK4s1u2tzdQfaHAAG0+wBz7+lSL8cfH1t4U0TVbHWNDuI7u3/wBHNzpd08yMR/EdOPT86u3f4Hd5XRs2lJtq/wCJ4l8YvGOqfELxxqmtwahJpFhMxjh0+4YCRVIwWLKRxnj5QvtW54K8R+IfA1vDrFhc634Z8/SLdZtYuGVbeJlH8L5ByVxgcc1lOQqlWUZK1iDxt8f7v4YfGP4m694htG1mbR9Ruba1hsHdp/KC5LDHXIz0x/Wd7+3h8UNWubue81e30e2vNOuTb3cNwjRurL0IOOCKKcdV9+wpS55Rv8J2Pim7/wCCkfw28Z+LrCXRNUk1GS7vbeSa0njtxcSROqgtuKE8fQVV+MP7eOqfETxNd6rY+H4rGGC5kt7eGKaSST5MgO5JwBkj862lJ0Y8sbJlVajw9LTW5638Q/2xpbOy8JappPhbxNe+HfEWm/a0d7SINJJKqgEfdHPJ6V5T8H/22/FfwCj1dfC2rJDoepCWW70/WrkOi7yQ2ArZyVGOe+K8fOKWKjjKnJNx0+RtIYHLsXh7zcZJ7e9a/nyuaun/AOPfVZ4rLwV4m0g21lPqesQWFu8xguJMbYxhGyAO57d6+ydFGmWNt4bNjaNdabBHc6pqEfmMfOdX/dqWB4VcnPcmvoMiWFjnWKxdKnJTUnqr7WikvspcOXj9nPGY2UZudOdoye9+bVv+bbH0Fb+EvCsUF9cS6Xo0Ug1GRlvJEt1YTvt+Zm2jLe5JyT618bfFK9a+u9b1CJrC6nvr3U7VZra1j2W7k7vlXuvUjrUU8XGlGS5E7+aOXizGYrExqSqxp3lGNrqWzTVtXu9Dq/EXhjwtZQ6rb3nhnxNfSaJCdqT3Nm6vI3BUrG2Fwoz1BroW8K+HLjwXrmu6BLqGqpFatFqmipqAtrPyDgZTHy4HbqPxrwfqNT2qg2krbtW0fW3qe/i5YKrhpQUZTj1jHW/ll6eZ4Xqmq3nh/wABeOEGt6ncXc5mvZxHdxzOoZ5AqrtUnK8V7Ofy/rT3cLWvHdOy7rvc8KxS1g6dKajJqzs7Jt2u1s2z35/GHjG90xrb/hI/Flwuo6iNQe+jt9NkaG3aMsUeNZsKrLycmu98M6nrV5Y6LrWo6Vp2k+I9V1CS0S2mkHkyLH0hLTkL82MrnvX1csJSjhY+4tLKzWuj/wA/I86hi8VPFVJqU4S5naT3s7q+vofoQfiPr1zOgVfCtsAzKOEJY9aq6r8afEfgfwpqen6L4G8S6xZ3Fo0aXFrb6b5oYHg4kwrr9f0rpoYeliqU406M3Zu11y9NetvM1rYytD3aslFbbNy83Bxs9ujb16Hjc9vfR+FtKutYu7aJfE+raLqU8EhUu1tZ75Fhz8rfKZ16jG4Hkg1teFZV/t2Tw14Qs/Dun6FpOkwXen6xNKzaTJIsKE+YcgqvKjdjGa9P6zU5HBr3b3fc8+hhqflBr33Jcmvo5aeepJ8T/hv4nfxjrHji+1Hwrq2p6yDfWC6fHJ9hT5FXDhzsOQMkA47V79qKeDNT8OWmhaTqHgLxZHoviOY32pSXdxHIlzPjDNGJOMAHoABz3rhqV6U4u6bb0u3a/nbXfQwdOrTftI8y05Y8vtXy2s1ttvfUq+LPgL4y1mCT7VovhO4t/wCx9VFmYNSvHj+aJhgv5bL26cjHpXS+H/g5qVr4c8L+I08L6hdeIdTgV4rSb7PcWcGDjcYZTuA5xtYDnpXvY7Ka9PGww1OGq3V3q+i5n6PQ8q4fz3AWjKvJpzne0uZRS0S1a+f+R7GfhTd3Piq78OeJdU8R6ZJd24tdE0+S9S08gKn3R5bfIM9QB15rnfFtxfeAm8OeA9M8La/4vvPEMV0dP1K0l+1p/ojrKNiOC2TkcKTx93nOOfJlh8bj8LjvY06rjbmldJvlt1ktLOysvwPoj6DjOK+tT2lShOFSCVrJ2as9dUk0t9UcJa3/ACNdNpckeiaLd28Pwy8OSG5uZJZ5VN3fTQExoBhRhCCTkdeMcV0Ohx+JjqPwe0O+1G48PaRplxqLWelJKs1rDNGpHnCMZIUfM2F59e2Dml9WhklCpNVJuKj7zaWzt6L7+p52OdKrmGPp0qk6ajOTVr3Vm0umr73e3kfVV5DZeMdA1HW7XUJfiHqFhqMlna+Hm8RQWUsKqQoAuJo1ICkfwEdhXXXWtfF/x/8ACfU7rw18MJfCtrpFsNOl0PXzJqbSW4gJBRJhGYySeG68+vf7D6C3mXC9LI6tNTp2alJytF2uvdtzP5eZf7fHDLF14vCVJybcKUjxPRPhZc/Cz4m3upa1peg+LNO8Q3TaVFa+IpZpr60aYHymJgQggdMj0r7T+JXwv8G/Avwfba9rmnaj4g1rW5TI2lX0sa2TtEh81jw74QjCZOOhIA717fEU8NUnCSqTSST5eXW63vvt93Y+d4WwGLo1qXJhVKUm5OnO9l00euvrd9j5r8Va/wDBDStAt9Y8O+JvEN74q+xB4NJvH8y1mmZQQCTGxMzHOCcbTwVOK9MX4V/Ezwwl14Xn8ZeCrBNO8Q2uqRxDQrmeOeGO4SQGQF5FyrR9eprm8dOMlGlCSb17H0Mq8vZNzgpxsrfr/PzRq6j8aPEvjCfw/ceDPG3izw3o2v6FDr8ht9Hmuk0+Cc+WjqjSKyR9cbsqO2TW5+yfqmt/Cfx4/jFvGer+LLvUGmN3D4m0C2vFj81Qo2PbMvynAwSRjPIrCnDFyh6NN/Z2V+/qfVYXE5NTrRnTlGU4SvNbSjGTel9Wu/oc78MfhF4+sfDtr8Z/hX4ovdEn8Q3FqviLTYoI2XKOGaWF5o2kQldw3Z9sVP8ADjStO/Z91W6tde8RaONb8RWH9o3GjyNdp5N3HGWKOwXIbJGRjHQV1eIvgHq+gWOh+MNJ0vW5tWstUhtb7QNVe6FncHftXZNYyOsmT/Eg4961q4mjDK42zNTvGN5cl9fPX1dJHh0cHj6ue046uxMJQTUpU3VlFXtZxh+EX8XwOp4FI8BePP8AioNB8YfAzxt9lv8Awfq1lpUfhm3EgaHToo5Lm4RZVYkPiXJOOrHGOKu6B8df2jPBHxJ1G5vr3xp8PGsdPgs9YvvB6v8AaxJI6qVtzJcBiNqKcvgEkkZNdNdYhRxdWi7SbV/+B6nz+SuEf7J9s28NqmlKOquvdvaTjJpNe8u+vWuC+jrx3wp408JQXkM3xC8e2Vj4X0K61x7O7ns5Zt9xHaMZXhWF2BhB8uCqgn7vFd58HPF2i3vgLwLp/iP4H6h8N/DOj6XcaLqGl6Zq+paVcQSP5z3H2eSB/vSEbUk2E4Hyqc5r1sp4irVsPChGrJUoOK5qknN8qSulb3Yn0PGWU4HAYvHJYdurZzqcqik5e6rRtu3ZN9bKzfQpfED9l/xdY6K3jfwL+0PcafqGrXzLp8OpaNMpGM/KxuPOUrnnOeeD2ryT9mL4peFbL4UeLPhN4V1i08Q+IdD1rSdP1nToJZLiOHfcEsXZQWy0xHTjvXyXGFHEQhUpUZJNpXi9uZbNdGfaZHOGEdH21NNRSdWKaehm+PfiFZ+MfHL+GfFug634s07S77StI0UQQL51vNu+1PKX2F/LJEQ7Fs5Hy8V6L4c+M/xq+FXgKD4eHwp8P/E1/q8mp6Vr2oaJfWVxfSRzxzTXMaKGcIJGBJQqxL/NjnH3PosTSoxoYii5OU07SS9229t7x7aOx6csFSzqnQQaZwuAqJzm3pqvlvvFrq16n0xYfErwnrfwe8XeINP/AGd9S+Jfgdr6RNa0S31d31q+hAg8uctGPKJhI27cLsz2x6HwzxV4D1OfTPhd4BtpvCl1bHX/ABffa9FrmrpZqJZEjgQ7SzbQCMhRyvJJ4r7H6tKs+RzTU5c3vTirr3ktE4eSPD+nkWkqSVPfRfbHwC0bwnqsGpfCnxNqOh2i61pAi0W3vGNzPdRJKZ4GV2G3aw3F+CSDyR0rfvPFFpqfjjVdQvNcsINFhvb3TNLjtJl/s6+8uQuH8tTu4wxEZKheQrDnPQeS45aacqzlFt9L6L7z7GNOq8LThGrKSUU7u1m7K9+5U8TH4beCJdAa68fWOq6VeaLfapJ4d8ReLUttWgVJQrrGlpdWobCKjBSFVuPl9jtUaHw+s9Y8UaR8Ofiha/8ACbQalquiagJLyw0B7d7e3LGdnmHltkOjqduOg/vGzGrqwrZNTlCp7RKnKUn9mSjFP8/uOLGRo4mXs8XKUF7vutNaJtq/3jbX4MXOn6z4a1C7jjm1Pw14WstFvxHJ5bXU9w8kkjuOSX8ybhckLkHA60fEvT/h94i+HHhPR7PxvF4i8V+NdJt7T+wLWVlEFtLp8KqZZwOOJBwPWiNDFKr9WqK1lqvw/F2HPRnhJSniaXvqV3P1WT3/ACfp6nKfC3Rf2dPD3ina78brP4NeDtSsrGM3fglLnUnt55hG8qm4aVCdgKHIyTtxkjnDuPF3hvwl8ZNbtrHUvF1/YeKfBtp4b1rUJgxmuJZGhSOOPzOqwkBju4Kt1PGKqliPb4yoqyg6yTaWyf9aPzXQKlFUK9LmhKUU5cjs9H11bbfLa7s1p63uO1LwjB4s/Zp8LeO7f4k654V1K58Y6VJ4p1+zS3vLmOE/MJwxI3rjlWz9a2fA/jn4r+A9Z8GyeFNL+InjNNV8P6Z4k1f4da+Ir7zLhpJCqzSCKESHYg+7kn0UZ71x+zalyVJ0/ZqN7K/T3uVu3Xuczp4uGCp4vC8tvYy5pJ07RTckla1tnrr5HZft5a5+zh4l+H+g6jr9/e+G9I0UQf2nq2hXFhPctGMfMIwQiLgjeWOAM8gkZFfGfhDxt+078E7X4CfDG08R6Y93P8M7fWr7VJUtmKXN3PI8j7Sej/Jzx24r1ZZvUzCpUhUoLlqe9KT8lfbdp+SO6dJYb3KdWKhDmUYr7W7+b9d1bbFOZxfFH4xeObrwDp3gHx/8atN1/wAVeJb2HV7LWNKt3gns4YAFRZrfb94tIQ67gM9SMgV5R8SdJ+H+h/8ADNvwBvb74x674P1PX4dUm8H2Phe6uJbNI7aF5YoIhIiq8kgLq7kKSAueeK83Cwr0nPFUJKVOpFO1rONmvXW/oe1VhiPZ1lWjONSEmocr0b36dD6Z/Zhh+G8nwQ8O2PhHjQJILaKP4U6L4gs4lhVAEhaa8CSxqMqMeXjb/D0r5v1t9X8KfHPxppWpfEjT/AHxp8bahoeuWtrNp8sOtwXU9vHbFzLIqOkUrNwwYfKnB25FY4WE6eKrpJ/bTTa0s9rr1O3DQUMPSqKEY15K8XJXTW9r6r16nzro2sf8K++LugzeF9M1TUNLuJdU8NztqENtHdZvIgJT5EjbwWyHbdt29vvGvRP2PfCM/gGa28LfC7wJB4h1r7J4j0PU9e1L7HcW9hqURhugGlHyFnhP7vOGDdCAK/K8Zl9CcOajK/Lt9+jWnzPoa8pYiKrOKjStqndPyu+r+Zdt/wBqvxJ+0N8RdWt/GvxE8deFNLt/FF7qg8KfDa6SWV7i7vfMhs1GwBFV5nKjG3Gc8ACvpPxnoGm+MP+CmPjPQfEMOr3ukHw1o8M+k2N1NaKzGLCzyqDgMRkgdCTn0r5t5Kv3lJypqjGLbcYpa+SVz0oY/HTaliq+HTahzKa0ilazclHbuzP8Q/BT9oj4E+F/CfibVPH0+pXOo6NDbR/2lY3FxrWsLE4Eqt52FQsvGFUke9FI7ZaXZp4nGyqU3zUotxWtlJ3a+7ToZfg74dfFHx/8Y/A37dNjYyeGfGvgXwTe6XaajbvIsU0sMNrNBE0bEcxusaqpzwp5GM1d/ZF/bz/s/wCB/hr4M8a+K9E8E2mr3+mN8V/CUNnd+IW8RBR9nsJtQjd0fYm0kyAnYflDdD56LizKsVOM44rNKXJ7Pd8sml7PXl0uut+z0bJ8NlWNwVHCRU3BttRulzLV8lnG99NNNLbneXnxP0ywi8L3K+H9O8ceI/hT4WCpo3gp7HTY7rEYVNUaZQxLOjHzP9lc+mbUf2KfCPiyNLjwn8QruOzudDh0vWJ5b+WN5tBdJJILeA+W+xQ24luOdoHTGVZRw0sNQxUKEIONRycm9VJuO3r6/K62cKeeVsRjsRhsRj5TpY7R34Qpttq60t119LpeRfCfb8OT+zt4M1G2vLKPwJ4h1K+hgh8iTW4rO5eXzgCCSLaGNYvl/dqOHjBrlPhN8evEfww8Zax4Ef4f+NdBu9TsY7Fb7xRrOl3epbWGfOXfb4UjOcPkAjBxxXRi8ow+PjVlLBxnWqNOSesoJR2ulq+j5rdutRqqjPFYeWHdONNRlHS0ZNX+T9Nr9bu1+OvgzTvBf7Jnw9t9J0+6tPGfhD4ZpqXhW11KPf4gtL2XVCV1HS4HDt5VrNGl9bru3Mjr8oI2+Y2xWKnKLj7NNW94+Qy7K6OJwVSmo2jLm12s9l8tLbrbsY3xK/Ye8S+P/i/4W+LFz8Y5k8SeEfF8fiWPUtHkFpLqOoXEP2i5laRpBH5q+YcAH5R8j8jq8w/aAtfiJN+yZrPw/8A2fJr/wCG1t4S8QeEX8UXE9lqdz4ijvHh2x6nqN2tnZyRNc3BkGXWQb87zEu0fQe23rucklFv9fM+s8GQHwr+1h4K/Zw+K2qeI/2trrxN4Q+KHjXTrTx1qXhqGVrRbZ2MzRxSFZYlCYKgKVJGCRnHMeM/Aelv+0ndeKPCGpfFzxd8YvGWqajDf6otvBJqEpMgDwP5sSqo3ADhgOhyOgr5PEXU5qUbKfZpJpe9b8rfJI9SnGTjJS1tpsb/AI1+MOn+LrzxJ8H/AAF4w8feJPHPxUuJr++1LbJDpx0eO8ksZZRZWR8tmhiIWGFDhmH8S45rvPjHc/EP4iaDrf7MOm6prX7P134W8EeJtQ8c+CNCltby+tpZ7bUFj1eOGY4LBhGuQONwzjgkzhpKMKlP3Yt3b3s3rppbrfbVXOWUnKEsU+e8VaNtLrRfqyT7vNEWmfAfR/hV8I7fTYvEmu/EPQ/hj4D8Oalo9nfW8EGn6Xe2q6qCqQWKvKZdJtyEzHHGC8I4HA1L8cq9bB4DHV6n9mUaChKKi5xjdKaTe6ctHfZ31t0OD93MqmazhU5cTKXLJtptK6s/W6SS8rWuc98QvgXY2X7MKz+H/if4ltfjBpPjbT9X1z9p7QHNwmr2V2sSSafqQZYWgmjhVFVAcKFZt2OPNPG37JnjP4feNfiXN8D9P8VeKPBni/x5qV3P4f8ADcUlxdxG7I3i3vFjYlISgKEnIzwK+ppaKU5KOnz89vUyrUMThq1CTc1Ld2eqvJad+l/S6L2o/C79qzxd+z54l+JnwE8JeL/hlo3xfXWptH8aS3F5p+jRyqPLjW6WWNZ5JBHb52qx8sKv8WQlj4/svi34o+Ifxc/Zku/i94Z+HHw5+G+v+DrKz8P2Wv30lnJqOgzGRJPLufMJ8iKPOY4x67TnGKn7bU/bF+CXxb0vxbFoXha41/xTdaddae15q+hzzWc8VxHHMy2t05mhfK7zxkY2kEAmg0m9CJ8SfH/Uv2s/hZ8BvBPjJdF1DQfE/gDwqbuXTdvmLF4hvvMcK24gny/J6c55xn0Dwj+yp4Zn8QfGT9lrQrzV/EHgD4q2djpfhOFrOOT/AIlnhm3s47N7C4kZw6XEqKCGGBx3r4/M8LWzPMJqEZe0q+7r0Ur/AJv+89zBZhhOXF4mtyey5ee/Rp3jryq2/wA9vI9n/Y5tPiF8JfDj+HdGj8K/Ffw5o3i2+trWLUWt45tNuzCJfL1O3kCmMNFhFRmz5jDnB41fg/o/i29+Jv7Zer6r8H9V8P8Agm98caL4e1h7zxRHpUz6Pq8CaGqJCnny75JGRyN0jbW6DGH8Z8C/An4H/DPxJpOh6Z8frNfA2t6X4dvNS1+2vdVn8+2u7W48pYfJgYEiSQKWHLLjnpVZdiKtXDU3KDtKUYf1t5P7kYY7AYahRxUqdaPNVpOba7K/T9Hff4l+ydqX7WOq/s+jxJo+p+GvBnjDQdIsUurHVdVuNP1VZvMYBZJLWZZG8k4bzjPIcHaW7Ul5deHrH9pnXfAHxs8O33w40u68MW/wqu7Zr6TR9ElNxOL/AOngtdQhZSVHFvCBkKQ44HjfwRvPg78MfAOuap8QfhfqPhjw1Y6fCdWt7e3vn1mz8zayNe6hMzq5/iLLGNxGFbPcjfhn/hr4Nn0/Srq/+GOn6j4w0pJNdj1TfdaJOYyrwgPE6yKWYrG4Urn7vOc1xxnelOa1vJar5tXdt7pJ21tdIqy9vhacm7Jw1+a/xJM4bXPEf7L+j/s4X/xu0vSYfGOjeE9S8MahqV3CwxqEWn3f2hWKn5Vcohb3UY6V4z8SfinpHxh/ZS+LPi/TYtQ0bwdofw88RNfXU0YhWeSG6WOJMnqzt/8AXr7iT5+VKD38yXo6dJN9NdTyZU3hvqjSWnK38trP/Jm28f7Ilj8UL7RUeHWvhXoWp3U2vReMdcsLmW8vFmn2gTywGRCdnCsu/IHJ3EV6L+1np3xN+IF/4D8BaB8G9S8C6YNUtdD8A6hIZJLTQYdQWNL+4zGqTSrI+GxuK9G2HIJFcMPbKpJXWu99vzf6m9SpHF4GdOUHJSSikv63vv8A6nzJ8avCXxC+HH7PvhPQr7UfEF14w13Q/COseI7nQdJ1C3sH1azuNQBsdPtCxG6O38xVYj+7wBjK/Vn7GnhP4m+HvjX8ZPhN8RPE/jTQPEf/AAk3w68J6Pot/rmqeTqGu+HNe8ufyJANi7ZM7WO0bhnJwDWOJlVrVrX0irO2ntba9k7fK+xvhVh8NhYxjJ8sLySeqe7u/m1fV9bvY/PjQvi18efCHxW8SeJf2bdf8d+BvFmu+K9U8T/FJfEU3hu+8R2l9cxSQT6VqKrGJVkhjQxPdI2djdOu3B7/ANPPwg1zxx4a8YeCfHNro95PqugeLdPs7630+6hJeKPQvHEOj6y6MG5E1pMcgZEbQYzIa8Z/tJRo1sTip1HTlBypp6x912dktNle13o2fM+Iv2fNp8LfHnwa+FGo3mo/ATxJ8Vrrxlc6pqNxr8njPQ9N03T1vNSkZYbmO6uGYKAULSIzMQDjJBwXlHwR+I/9oPrf7QH7YHw1/ZB0P4g6d4uivNc0JLhLa3j8SaYhfyhqSIjSrGZWUKoJ2kAMSTurKp4J0WlkKqYh0ZS5qsoq+spWt7ut3tY+k8LPqVTL1Xz+vDnhZqMH8Kcs2WtNNLaXJzJa3+F9j+29Zo1r+1x+2N+zL8JfCWjaL8QfhDrNj48i07xJeyx3uvabDZ6pNG0zS+UpCgI+QmTjaWOQeP8A2I9Z+MHwp0R/hp8Z/HHhnxpPb2q2Hgbxjcabqf9p61qfiQSXR2ks8l5F5e3DdgNpAGSejPMRWqV6d4aS+TsueOvn57n5TnGW4KlSqQz3LHjfZcyl7STV1bVPRWT8tT9Wv2+/iV8MfhV4u8EWfhPxf4k+I2q2OjTaZd6tpmnaPp9joMl7eSBIg8Vzc3rz/KZFTOzhXVz8v5+fs5/HjVPCnxes/hXq/iL4l/FP4l6ho+jP4g8JaXp9rrOh2DXVrC8VhqDyRGOPzJFy6qpLEgNn73z3iM5wVWUZqvGEV5N/r9bH7DluR4qNPCTpVXUrTaW2y77t23bte3eW8HwctZrv7bJ8BPEvxt+IPjDQ7vSLe/Ws6H4kms7vy7g6jqBgTZ5m1WDDgbhgnNfJnw48TeCfifJ8WNQtPAnirxb8HvD3xQ8NeH/D/wAOdRutNW+kjhvHnvNQsLWErqAa4jjVIo3RSgKswyMmJPD1aMKuLhKXJ73NPd9N79LfJnq0njaM54LESjF2cY07q2m1lvrf9f4H3F+wB+zZofgv9uW7+LninQdH8UeE9C8P6xoGnWdz5Eb6rrc7IvmTQggqkQHyj7+QFHVq/NrXPil8PNa1LVdPvfhD4m+DfjTxJ4+0jR/Btl41s/B1zqF2tnK1zpdprmp3zSWaH7Qh8xCo2hgx79Mc6VKjT9nQpyc4r7V7vmSumrNvV6a7afhvFUKk/q+Pq0r1E5e+veVr72jzxb6bXV/Oz6B+J3wr+OH7Peua/wCPPg18MNVmh1nUIfFOqeENSv7DxLb+KJbeKG3s7u+tnhklXKOVDoD8rjAJG49T+y38R/iJN8Pfs6aBa+CtN+BvwQ0PTtR8c2Hnm41K78SeJJLa1uNMlgjJzNNGuwNk/KTnOOKmFWKoZlOK9xRTte+7ckr2vffTQ7KYXD1K2EpVeGcVxFUnpTvGPLJNXSc3N3td6XVr29D6u+JPwD0D41fDL9rb4EfDnwda3+of8In8G/Gfhvw5o9hb+ELu81OKG3WKOONk8+6ld1LNhyXxliByMzJ8f/g/d/Fj9kb4ufDLxp4Ltr7XvgbqH/CHWEurxPa3eofaZmtrGXyzziMhQRyNvJAr38uo4jCctfE3c+bRLayt16afe2e3VeGxuEyrMMLQVKjClUcnaV5e06prr7uvzPKPj1+xP4o+IP7VHwV+Mvhn4pXVhpPxJ03XL3V9KgstpNpa2iJZSR3Q52r/AKscEuCD9fZP7J2k/wDBRH9kvxLpfjnVn+KXwW8rSfGOiXPhXxJq3iBrXJt3jtJoHlXa4DMwwOmCcg16WQ5a8zw7xM5qLimkt7u2z6dnr8i6k6WY5Y8VWpxoqN1ypprsm7rdKy06/O5wX7Kn7Z/jH9lT/gp5B8PvCXg++1XSb3wvp3j/AMPXF9qjXltqJtbPULdIpHjGxcvgAHIOa/ZL/wCCu3hy+uvgH4C+EuqaDfatpPij4X/E7RWW9gWNIrvwRdNdyTlWIBZl2n/PFRM6q9OcJpw1TbX4m4P7evh74M+CH7K3wN1LTfgd4g8E6pqd3deLPBevXV04vLqCJ3t4PsLXgdmLbzweCvuK+N/2jvij4z+EfxCu9L8C/wDBKz4s/Eq+tbdGuv8AhB7yxsNO3hG3Gzkube3VtxGD5bnAA45OKyp9aN7npn11+wN+zt8HPhRHY6j4w8Raz+0H4z1PxFp2v+LdPNvp+iaTNHayi7TSprlvO+yKCAFCZVFOHySSfCfiN8FvB/xe8Ow6zD4Y8VaZf20bWlxa6p4i8ReI7VdP/wBKtrKW5aKR4PnJSQBG3ZBz0BzkfKUaMZJa2eqt9/8Aw9z3tCzR/tN23wN8D6h4Xh+Mn7TPjj9l/wAK6la+NdD0Lwp4u+I7aTd2EF1pNyY5RYapZNZywSK5jJZWIIOM8kdfGXg39my++C3wl+CFn42+In7Nfg39jH4f6fDa2HjLwH4g8K6LJqGmaXJCftkF1Ndi6e0sZUZnQAjGSvOTWMKilVnTmtd4rp6PyKqctvdpSS7N6+h7D/wU4+EXhD4Q+I/g18d/gH8Rdf8Ahd4J8VfCTw3daBY3PjO18P62q6zDd2N1iXUnEQmUNE+O6nBHY/k8/wDhNaJ8A/Dnx2tfGXg/VPGnijxjof7Oep6P4svNG0bxf/Y8l61hqv8AZ1oZRGsjEoqqSACFGCc4x6lfmLJPa7z2DwtY/Fr9mz9o+P4z+Fvg7+2F4X8aaH40a0+MHwk1XW/DdnfW3hoLJBoeg6lZW1xaRm3c3CXNnJBGjZxwOla3/BQDQv2hvjB+zN8bvhR8FfBln4b+GP7TvhO903xFc6jrMtzrGuabpbQJdz21oItqxvdOJGVHbCnoQBXJOh2PrXJ1f+CTPhjwhc6P8Nfhd4e+H+jWvhf9nj4paXomrWttZ+XITHpWojUrjz3LMWLQE4UAVyeE51VJtdDj4xzrH4vNJw9s3GmlCK7uxV/aj/bY+L3jDwrdfAf9nbxb8Lrfwz4gsJ/hr8LvEOoJ4kuP7YttXjlubu5tdO8+WKNYpVjXaGycZHPNdRo//BXL9mH9k/4B+O/2c/C3xm0L9oz/AIVfK7x/Fnw5o9n4xvtU8O6xGjHQ/EXlafGsiNIksKm/uFjLHc+7HFdMM67bnJ/wYS8O/AH4IfBHxhN8Gfh5qnwm8a+ONO8YeLH1vSrm51NNOt4bXzrO9t7yVvNkLJ9oe2ddvKyDnPAqpe+8eUpxLf8AwWX/AGVPF3/BRX4HfDlh8GdA/Z58R/AL48/DfxldJcap8TNT8VnW00zT7W6u4/slpoHmRKJCfKZ7qN1b5cjjNeyWDqYmErJ6vdJ9TOJV/wCCS3wk+LPwg+EfxI+BHxO1HRZdC8EePvFHiDRxY3OlNrGl/ErSbGHzhp12spZbqZ2OyTZ0GEAGM1jGJ8nfB7/gpJ+0T8PP2X/iR4J+Huk/Cn4p+NPCniLXfCdv4V0t7eG9/sbxLPaHZa6rpulWBltJ7nfGLqKeWQQOcK2QM8o5BJ+xpd/tV+MvD994N8N/8FBvFP7C/wAHNP0yy0mLVvh/4/12O3s3vLeQQzXOu2B1p44p5C8srOZJJmJChQAK5JHNyJr8wfnp4Y/4KRfEW98P/DP9sb4I6nD8EfH8fxA8c+B/2jNKuvDOl6na+LLe7vT4HurVL3Ur8xPY3qQr5u+7ZFXZ/r2AA9s0/wD4KNfs1/Hq7+KH7ZXhPxF4DttM8J+K/AujeA/h9p/jGx+LmjeLPFPhPVL/AFVdZ8Qra5t5dJEVu8QdVULIvlE+bdENNJ8MUz9CfEk/g7WdXGpaHeS8+F7XcSHVB9qT7LhS5uYGSMRqJFZUYDdG7K6AlgwPfNrf1aM/n3+Fv7SGt/Er4x/Dv9oH4fQ6JrPxj+Gngx9O+K2mR6rbWut6RBqE4t9L1LTJR0u9MuvJe8tH4yYQeJEYM7BnH9v/ALRPxb+F37OHgPwN8OPGmn/Dr9s74MeN/HmreLdOuLnXvBer3+h6dLY2z+Epodq3T6xc2hfzlUNbRh24kAZG6M/WnLFzgnJNxey9bnwV8Q/+CjHwa8G/DTx78E/HGo3+kP8AHP8AZK1a5+LnhDTdlvqWmfFy38Kxf2bYWFyGMkz2lw8SooLhR8pHQg/JX7I/7T3i39mf4jaj8L/if8O/t/xV8Dyl/A1h8NvhH4K0C7+I4hjhVLnS7/WbS0/t6K10G+uBZx3WpJdxXlu06xsBK0Y++x1Nwqx9mo/al+Ga+RrVy6kJQqrNZUItPWKpTUrfJ6rtqmeqfHP9qbwL4P8Aidf/ALK3x18QeAPCGuav8PPCfwJ0jUPEMngjxT8TNFEjJ4q8U2ep+Gp5L1ddh1O4tINNsLqO20+dNNtLqVBF5jb6iOEipc7qJ+SQrYqnGjKlhKNenyzlCo5vSz3Tjo9tLp7efnfwF8Kl1z9mbxVcfDL9kXWLfw4fEurQ3HjjQ/D3hl/Hvh/ULJ/Oi8Nt4h8Xa5D4j1K1VPNtoNV0fS9Kmzui1CxvLsQ0J1+TZKrJy5VF2T6nLfCO88If8FC/CPxp+A154o8Tfsw/Av4/eD/AHgj4hWehP4y8S6xa6hb6tc6LBpOowxw3Vmzw6SJrqHybWU20YaBpElkRtqlp0pOUIuT8+3oO0vNqn/B1Z4X8Mx/F39nGTwH8IdY+H+j/ABr1rVfEHhr4k+Jdek8WXfhvxILeLEeo2FnaaKrSSIJimoWQlaEho5S/IrMeE/Zj/Yr/AP4KZ+DP2qfhzpNr+y9o/wCzl8RPgf8AZodQttC+1eLtVttOtfGVvqlxJEtw9pqyandWjySMJzJDZRlnV3+zSzW/0GLN5wGaKl/wWj+Af7Qfx+8HfCPwL8YfA/w0+H/ibStWm+OHjO7h0zS7vUrWF5bG/wBM0ea6nkJMUhS6ltoTsP3xX1b7UD6v/wCCGrfBu8/Y6u/2cPB/jDQ/Fr/A3xjqt/rFvPpb+D5dNGlSG6mknE8sk32dQiRiNBIzb2LoYyGkH0lT45W9eXp/X4n6CftZftCf8FAP27/jD+z3oP7BfwnX4t+B4fE9rL8L/AlvC+hafFo7KkP9n6zD/YkN1qqPMfMj8+aUzSSvuVcKH6P0z9rfWvE/wU8T/tw/8IjP8JvFeqTXCa/4fkuP+Jn4dkS2GqI8chjG/YykM3yMCM8iqZ0r0LH5afBP4dz/ALSXxI+HPxm/ayvP2bPHOhXHhP8A4SG60XXtb8TfEzUvDUmrWFhqOhXOkR6fDqGhRfaXNhpMV9Z2M0cbskSNBKysw6T4WP8AtLfE79oHWfg38Gf+CCHhv4KfGbx/rWo+Bte1/wAFavfXur3Fhp+r2V5eXF1p+j3dvfg2rPJe2F2Iq2zyGKKM+YShLOTZOKi4UJN3TlHy/wDkiD9mL/gmL8F/2OfHXgn4tX/jLxP8Kryy+H/gnQ4vD/g+O+s7XxF4kOoaXp1rHrGq39hfaPqF3p15JJI17c21tdGJMmGdjhqOaOZQT9Dq/wDBWj9qfx78JfhJ8e/gD+zF4c0aw8Y/FXwj4l+Hnwi+HXwp8J/BrWNW1Sy8KtdLqd/qfii38O6lDBJGBqGsWmozXjGRjLaW1uFjlgczajyuS5Iu3zvdN2+6z8z8hf2bP2R/2VvjJqPgNv2Zf2VdE/aI+LGl+EvGfhzRN5OE+zQy7o7K3l8wIFVjDEXVfMdA53LsyFPaWn/BNT9g74deIJL79qj9hFtX+FXw9Sz8K/Ef4t6DqniXXPDGtWbedK0PhS1vZNO+1RfZxJLZG/t44BqVvJMWdLaytYKLO6sf0+mmaerePfhb+3t+zt8Qb1fG37I/xG8aal8KbqXWPDHwk+JnhfVNKvdN1vTdT1HSbq+0G7tLc6VCPsWt6VpFuiXB8i6+y2VnPdXWmxu1rI4e/Q1PU9D/bk+Df7V3gy9+Fn7QXwV8C+F/inpPwP8AHa2viu4m8KaB8YZdPa8PhXR/E5trfT49Yu0lmW4Hh1Yp4pkw8c0gOMEQ2fNV+5c+T1L/AIJ/fEL9rzxF+wJ8PP8AhHf2gbnWfhl8MdEWTVPjHDr/APbj6Pqrx3jR6f8AWWGsXuqWEV0rXMUsFs9nGNskN+6z20TpZmfN35bHnvxA/wCCiH7Gxh/aU8S/tKfGv4lePtN+EX7LfiD4caJJo2g+P7z4reGvHcNxa3x8PJovh1rab+yI4pbmPT4o7NLNrfzCWM1zeLj0KdepydPc5s9h+BfjT9vXwN/wWy8O/s8fCz9qL4pfsYfDT4I/DjTPGvh39nnU9GvNE8VfETTdV1L+1Y9K1rWzpX2PVhpxEMSXDYsftCSGIzgKy8kG6E+p6Z+wf+wL8Sv2vPjZ4y/a6/ZV+InxV+D/APw6P8R/DPxl8QPHmua94e+Pfi7Wd8FzqE2v+B5bhNH0HVJYY7vUbe0hvLy5jhnktmuN8UCzCsm7xT/4LGfs6fBz9jP9lD4tfEf/AIJ++F/+EH+Mv7a+p+KYvGfgbxJcaHrGhftG2S6Ja32i+IU8Q6lZeDbG3MWnWM+oWNteXVu3k6daJDeaTZs91Zia6HfH4Qv6H6t/tz6LH/wQ1/ZO+GXwF/ZZvPgt8M/2f7j4gfETU/jRrujpJ46+Kn7SJj1a9vfEviq10yJbq3vtOvGka0toFSG4Z9sd2wV1R/lT4e/8HFHwK+Cvwo+IX7Hv7RGkeLPFfgT456d408L/ABF8ffD3w7JeaNqOr+IrKS18/TVSGKQhPFEXmlJEjhlk8VL68eTb1PTzPDyg6dWK+F8qfqru3yPpT9vD47eFPh3+0V4m8P8AxG/aO8Sf8K/8Q+BPDnj3TPhz8OL74a+MdWvNBuL3WNB8TX1z9oj0PWp3e5Q+Wkkwk2qwCFGEj4P7TP8AwSD/AGI/ix8UPj/8atN/a/0z/hCNa/aqP7QngTQfH/haOxTT/BHh6e2+FGqWV5FKXxq0l1LbzLbzGKZVilVSwJ7r5PHd8Zv8rH5vaX/wYh/Dj4qeCPHHhT40fBLx98SfAdxPJpWt6vqjW994UtLxJl8tLOwS30qNrRTaQObiJVjRnZWn8pmfvH1I2fw8/wCCM3iyw1Pwp8KvFmnP4K+GPg7Wvy+GfBvxQ8Mfbs3vhg6tqmlt4OcfaJZneSyuLCa3SdNQ0/UFmt4ZFEJWqLf6m8v7P7cmpfsUeDP2Qv2hPhz8V/2h/g18fvCXhO1+FOseH9D0f4jfs46lrfgzS/En9lXMl3Z2uq6dK8U97b3GqJJGsggmhvWtvJmaVYnlb4v+C+vfB6/8J/sSftE/BLTfGfgLR9Y/aN8NeALTRfEkWi2cVl4v1mB7HVdLmaKOIbF0m5VntYTJuVV3FnJBr0Y0bQdvP7uj/wCmPQ8c8Yfss+F/iBZan8aPEH7Q37M/g/8AtPWRo6f2b8PfFXhKTRPEFhpOi6bpjx6T4h8QWMJ1K706CNZ5JpJYYGl2kSKyqEwKpgP6w/Yp/wCCwXwQ8d/sw/tSftCfArxP+zJ8OPjz+z9ov7P/AIg/Zz8QfGTw9rWm+J/H/iiGPxN4E1TSfGV/aWXitl02/ki1G9soxdG1Zi8u1C6aNdLfPNOZ9O/sK/8ABdb/AIJoaD+0P+xtdfDnwz+xfff8IJ8PPgXqGrfF7wBN8G77+1Jp/FlvaLo1qsNrfSaVImpyNKHs7lI1tmiZgkKNb/Pg8F+If+CiX7ZP7GP7MP8AwQl8M/GX4m/8Eo/iD4n/AGudN/aD8VfGP4eX/h74Qac0vgDRdUlstW8Oahq2s31laaVa3NvdLbS6FGjJY6dbmB5Fjg8kC4J2ZiReAPhP8FPjj8GfFXj34feJfgT8L/hL8JPgH4e8a+Ofgp8J/iD4w+Kni+z1j4z6a1ra3yT2fw907RDDY6zcnUxCgkJaGx81R5UKkYb4+IPwVf8Aby+LX7efgb4L+PvhL+0D8QdL1XUdF8ZfGr4leLvGPjf4ufEPwrdQ2+k3Gp6V4l1fxtf6hqlrEyyw3D3GstOW/wBWE2qjdUv0DPRPG37dVjpWifCf9qP4gfsm/C/4pf8ACQ+F/H/w8/Z8tNX0PwJf+IhqN5eeDdM0J9M1O1tpftUY1mJdOL3kN9JN5yG4a+2rFJI/pD9nkj7P6Hzv8Hf2vvAXx1+A3hX4XftDf8KZ8d6J+zT+2T4kt/Gvij4mfBj9oTwXI6fBXxHouvWeqeJIorjMkl5HDJDJLcfuYhA4Ub2Vq+mv2afhJ4w8Kfsb/Af4faV8O/ip4J+N/jFbjwn4A8TeKbPxJ4U+I2tLJZ6XpvwM8y0vNEvLKP7BNcx6dJcwbF3KXjVVGamtgBm0KnZBwSRwOzwbWI5/lVrxPFqwtzezKyOVeWPE6UE1RJQMmhU/Y9g9Kt6Nek0E9qN+i/P+A3ybcgFzKu8Y/OqFyKwJRSP5qBrJhJGNaQMOa7YR8zZLHPc+8KPh1pLqzStXyOIlGC4g+ztxBZVe3XP50/7C/7F//Z"
+                                 alt="Istiak Abir - Software Developer" 
+                                 class="w-full h-full object-cover rounded-full shadow-2xl">
+                        </div>
+                        <!-- Floating elements for visual appeal -->
+                        <div class="absolute -top-4 -right-4 w-8 h-8 bg-primary/20 rounded-full animate-pulse"></div>
+                        <div class="absolute -bottom-6 -left-6 w-12 h-12 bg-accent/20 rounded-full animate-pulse delay-300"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary mb-4">About Me</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+                    Passionate about creating innovative solutions and solving complex problems through code.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Professional coding workspace image -->
+                <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                     alt="Professional coding workspace with multiple monitors" 
+                     class="rounded-xl shadow-lg w-full h-auto hover:scale-105 transition-transform duration-300" 
+                     data-mock="true">
+
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-secondary mb-4">My Journey</h3>
+                        <p class="text-slate-600 leading-relaxed mb-4">
+                            I'm a dedicated full-stack developer with a passion for creating efficient, scalable, and user-friendly applications. 
+                            My expertise spans multiple programming languages and modern web technologies.
+                        </p>
+                        <p class="text-slate-600 leading-relaxed">
+                            With strong analytical and problem-solving skills, I thrive in collaborative environments and 
+                            continuously adapt to new technologies and industry trends.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center p-4 bg-slate-50 rounded-lg">
+                            <div class="text-2xl font-bold text-primary mb-2">15+</div>
+                            <div class="text-slate-600">Projects Completed</div>
+                        </div>
+                        <div class="text-center p-4 bg-slate-50 rounded-lg">
+                            <div class="text-2xl font-bold text-primary mb-2">4+</div>
+                            <div class="text-slate-600">Awards & Certifications</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Problem Solver</span>
+                        <span class="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">Team Player</span>
+                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Quick Learner</span>
+                        <span class="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">Adaptable</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About Section -->
+
+    <!-- @COMPONENT: Skills Section -->
+    <section id="skills" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary mb-4">Technical Skills</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+                    Proficient in modern technologies and frameworks for full-stack development.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Programming Languages -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="flex items-center justify-center w-16 h-16 bg-primary/10 rounded-xl mb-6 mx-auto">
+                        <i class="fas fa-code text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary text-center mb-6">Programming Languages</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">C</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">C++</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">JavaScript</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">React</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">Java</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="flex items-center justify-center w-16 h-16 bg-accent/10 rounded-xl mb-6 mx-auto">
+                        <i class="fas fa-laptop-code text-2xl text-accent"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary text-center mb-6">Web Development</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">HTML</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-accent h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">CSS</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-accent h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">Tailwind CSS</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-accent h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">Bootstrap</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-accent h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database Programming -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="flex items-center justify-center w-16 h-16 bg-primary/10 rounded-xl mb-6 mx-auto">
+                        <i class="fas fa-database text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary text-center mb-6">Database Programming</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">MySQL</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">MongoDB</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">Appwrite</span>
+                            <div class="flex-1 mx-3 bg-slate-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills Section -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-semibold text-secondary text-center mb-8">Soft Skills</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-lg p-6 text-center shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fas fa-lightbulb text-3xl text-primary mb-3"></i>
+                        <h4 class="font-semibold text-secondary mb-2">Problem Solving</h4>
+                        <p class="text-slate-600 text-sm">Strong analytical thinking and creative solution development</p>
+                    </div>
+                    <div class="bg-white rounded-lg p-6 text-center shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fas fa-users text-3xl text-accent mb-3"></i>
+                        <h4 class="font-semibold text-secondary mb-2">Team Collaboration</h4>
+                        <p class="text-slate-600 text-sm">Excellent communication and teamwork abilities</p>
+                    </div>
+                    <div class="bg-white rounded-lg p-6 text-center shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fas fa-rocket text-3xl text-primary mb-3"></i>
+                        <h4 class="font-semibold text-secondary mb-2">Quick Learning</h4>
+                        <p class="text-slate-600 text-sm">Rapidly adapt to new technologies and methodologies</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Skills Section -->
+
+    <!-- @COMPONENT: Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary mb-4">Featured Projects</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+                    A showcase of my recent work and development projects across various technologies.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: projects.map(project => ( -->
+                
+                <!-- Bank Management System -->
+                <div class="bg-slate-50 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                    <!-- Modern banking interface with clean dashboard -->
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
+                         alt="Bank Management System Dashboard" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                         data-mock-image="true">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-secondary mb-3">Bank Management System</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Complete banking solution with account management, transactions, and reporting features.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Java</span>
+                            <span class="px-2 py-1 bg-accent/10 text-accent rounded text-xs">MySQL</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">GUI</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <button class="text-primary hover:text-blue-700 transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-2"></i>Live Demo
+                            </button>
+                            <button class="text-slate-600 hover:text-secondary transition-colors duration-200">
+                                <i class="fab fa-github mr-2"></i>Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blood Management System -->
+                <div class="bg-slate-50 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                    <!-- Medical blood bank system interface -->
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
+                         alt="Blood Management System Interface" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                         data-mock-image="true">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-secondary mb-3">Blood Management System</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Healthcare solution for blood bank management with donor tracking and inventory control.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">React</span>
+                            <span class="px-2 py-1 bg-accent/10 text-accent rounded text-xs">MongoDB</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Node.js</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <button class="text-primary hover:text-blue-700 transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-2"></i>Live Demo
+                            </button>
+                            <button class="text-slate-600 hover:text-secondary transition-colors duration-200">
+                                <i class="fab fa-github mr-2"></i>Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel Reservation Website -->
+                <div class="bg-slate-50 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                    <!-- Luxury hotel booking interface -->
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
+                         alt="Hotel Reservation Website" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                         data-mock-image="true">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-secondary mb-3">Hotel Reservation Website</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Modern hotel booking platform with room management and customer portal.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">HTML</span>
+                            <span class="px-2 py-1 bg-accent/10 text-accent rounded text-xs">CSS</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">JavaScript</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <button class="text-primary hover:text-blue-700 transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-2"></i>Live Demo
+                            </button>
+                            <button class="text-slate-600 hover:text-secondary transition-colors duration-200">
+                                <i class="fab fa-github mr-2"></i>Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weather Web App -->
+                <div class="bg-slate-50 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                    <!-- Weather application interface with forecast -->
+                    <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
+                         alt="Weather Web Application" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                         data-mock-image="true">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-secondary mb-3">Weather Web App</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Real-time weather application with location-based forecasts and interactive maps.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">React</span>
+                            <span class="px-2 py-1 bg-accent/10 text-accent rounded text-xs">API</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Tailwind</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <button class="text-primary hover:text-blue-700 transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-2"></i>Live Demo
+                            </button>
+                            <button class="text-slate-600 hover:text-secondary transition-colors duration-200">
+                                <i class="fab fa-github mr-2"></i>Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Movie Search App -->
+                <div class="bg-slate-50 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                    <!-- Movie database search interface -->
+                    <img src="https://pixabay.com/get/ga12133739205e89ff2934929740605ec028b02b63a8ea50f18c649a3b60e9d8bd9bec0c6f8875113d2b4ee9f1ef529223acfc587c3f52de4c5b148df359c594d_1280.jpg" 
+                         alt="Movie Search Application" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                         data-mock-image="true">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-secondary mb-3">Movie Search App</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Movie database search application with detailed information and ratings.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">JavaScript</span>
+                            <span class="px-2 py-1 bg-accent/10 text-accent rounded text-xs">API</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">CSS</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <button class="text-primary hover:text-blue-700 transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-2"></i>Live Demo
+                            </button>
+                            <button class="text-slate-600 hover:text-secondary transition-colors duration-200">
+                                <i class="fab fa-github mr-2"></i>Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Real Estate App -->
+                <div class="bg-slate-50 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                    <!-- Real estate property listing interface -->
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" 
+                         alt="Real Estate Application" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                         data-mock-image="true">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-secondary mb-3">Real Estate App</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Property listing platform with search filters and virtual tours.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">React</span>
+                            <span class="px-2 py-1 bg-accent/10 text-accent rounded text-xs">MongoDB</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Express</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <button class="text-primary hover:text-blue-700 transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-2"></i>Live Demo
+                            </button>
+                            <button class="text-slate-600 hover:text-secondary transition-colors duration-200">
+                                <i class="fab fa-github mr-2"></i>Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- @END_MAP )) -->
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="inline-flex items-center px-6 py-3 bg-primary text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 shadow-lg hover:shadow-xl">
+                    <i class="fab fa-github mr-2"></i>
+                    View All Projects on GitHub
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Projects Section -->
+
+    <!-- @COMPONENT: Achievements Section -->
+    <section id="achievements" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary mb-4">Achievements & Certifications</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+                    Recognition and awards that showcase my commitment to excellence in programming and development.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Programming Contest Achievement -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-trophy text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-semibold text-secondary mb-2">BUBT Programming Contest Awards</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 bg-primary rounded-full mr-3"></div>
+                                    <span class="text-slate-600">Junior Division Award (2022) - Secured position and gained reward</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 bg-accent rounded-full mr-3"></div>
+                                    <span class="text-slate-600">Senior Division Award (2024) - Advanced level achievement</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brainstorming Week -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-lightbulb text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-semibold text-secondary mb-2">Brainstorming Week</h3>
+                            <p class="text-slate-600 mb-3">Active participation in creative problem-solving sessions and innovative thinking workshops.</p>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-purple-500 rounded-full mr-3"></div>
+                                <span class="text-slate-600">Achievement Award for innovative solutions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rover Scout Group -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-teal-500 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-users text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-semibold text-secondary mb-2">BUBT Rover Scout Group</h3>
+                            <p class="text-slate-600 mb-3">Active member demonstrating leadership, teamwork, and community service.</p>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                <span class="text-slate-600">Achievement Award for outstanding contribution</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Skills Recognition -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-500 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-certificate text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-semibold text-secondary mb-2">Technical Excellence</h3>
+                            <p class="text-slate-600 mb-3">Recognized for outstanding technical skills and problem-solving abilities.</p>
+                            <div class="space-y-2">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 bg-blue-500 rounded-full mr-3"></div>
+                                    <span class="text-slate-600">Full-Stack Development Proficiency</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 bg-indigo-500 rounded-full mr-3"></div>
+                                    <span class="text-slate-600">Competitive Programming Excellence</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Achievements Section -->
+
+    <!-- @COMPONENT: Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary mb-4">Get In Touch</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+                    Let's discuss your next project or explore collaboration opportunities.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-secondary mb-6">Let's Connect</h3>
+                        <p class="text-slate-600 mb-8 leading-relaxed">
+                            I'm always interested in new opportunities, challenging projects, and meaningful collaborations. 
+                            Feel free to reach out whether you have a project in mind or just want to connect.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-envelope text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-secondary">Email</h4>
+                                <p class="text-slate-600" data-bind="user.email">istiak.abir@example.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-phone text-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-secondary">Phone</h4>
+                                <p class="text-slate-600" data-bind="user.phone">+880 1XXXXXXXXX</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-secondary">Location</h4>
+                                <p class="text-slate-600" data-bind="user.location">Dhaka, Bangladesh</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="pt-6">
+                        <h4 class="font-semibold text-secondary mb-4">Follow Me</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center hover:bg-blue-700 transition-colors duration-200">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-gray-800 text-white rounded-xl flex items-center justify-center hover:bg-gray-900 transition-colors duration-200">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-blue-500 text-white rounded-xl flex items-center justify-center hover:bg-blue-600 transition-colors duration-200">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-blue-700 text-white rounded-xl flex items-center justify-center hover:bg-blue-800 transition-colors duration-200">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-slate-50 rounded-xl p-8">
+                    <form class="space-y-6" data-implementation="Contact form should handle validation and submission">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="firstName" class="block text-sm font-medium text-secondary mb-2">First Name</label>
+                                <input type="text" id="firstName" name="firstName" 
+                                       class="w-full px-4 py-3 bg-white border border-slate-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200"
+                                       placeholder="John"
+                                       data-mock="true">
+                            </div>
+                            <div>
+                                <label for="lastName" class="block text-sm font-medium text-secondary mb-2">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" 
+                                       class="w-full px-4 py-3 bg-white border border-slate-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200"
+                                       placeholder="Doe"
+                                       data-mock="true">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-secondary mb-2">Email</label>
+                            <input type="email" id="email" name="email" 
+                                   class="w-full px-4 py-3 bg-white border border-slate-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200"
+                                   placeholder="john.doe@example.com"
+                                   data-mock="true">
+                        </div>
+
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-secondary mb-2">Subject</label>
+                            <input type="text" id="subject" name="subject" 
+                                   class="w-full px-4 py-3 bg-white border border-slate-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200"
+                                   placeholder="Project Collaboration"
+                                   data-mock="true">
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-secondary mb-2">Message</label>
+                            <textarea id="message" name="message" rows="6" 
+                                      class="w-full px-4 py-3 bg-white border border-slate-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200 resize-none"
+                                      placeholder="Tell me about your project..."
+                                      data-mock="true"></textarea>
+                        </div>
+
+                        <button type="submit" 
+                                class="w-full bg-primary text-white py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors duration-200 font-medium shadow-lg hover:shadow-xl"
+                                data-event="click:handleSubmit">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-secondary text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center">
+                <div class="mb-6">
+                    <h3 class="text-2xl font-bold mb-2">Istiak Abir</h3>
+                    <p class="text-slate-300">Full-Stack Developer & Problem Solver</p>
+                </div>
+                
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="#home" class="text-slate-300 hover:text-white transition-colors duration-200">Home</a>
+                    <a href="#about" class="text-slate-300 hover:text-white transition-colors duration-200">About</a>
+                    <a href="#skills" class="text-slate-300 hover:text-white transition-colors duration-200">Skills</a>
+                    <a href="#projects" class="text-slate-300 hover:text-white transition-colors duration-200"><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Istiak Abir - Full Stack Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#0F172A',
+                        'secondary': '#1E293B',
+                        'accent': '#3B82F6',
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="font-inter bg-slate-50 text-slate-700">
+    <!-- @COMPONENT: Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <span class="text-xl font-bold text-primary">Istiak Abir</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-slate-600 hover:text-accent transition-colors duration-200">Home</a>
+                        <a href="#about" class="text-slate-600 hover:text-accent transition-colors duration-200">About</a>
+                        <a href="#skills" class="text-slate-600 hover:text-accent transition-colors duration-200">Skills</a>
+                        <a href="#projects" class="text-slate-600 hover:text-accent transition-colors duration-200">Projects</a>
+                        <a href="#achievements" class="text-slate-600 hover:text-accent transition-colors duration-200">Achievements</a>
+                        <a href="#contact" class="text-slate-600 hover:text-accent transition-colors duration-200">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-slate-600 hover:text-accent">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-slate-200">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-slate-600 hover:text-accent">Home</a>
+                <a href="#about" class="block px-3 py-2 text-slate-600 hover:text-accent">About</a>
+                <a href="#skills" class="block px-3 py-2 text-slate-600 hover:text-accent">Skills</a>
+                <a href="#projects" class="block px-3 py-2 text-slate-600 hover:text-accent">Projects</a>
+                <a href="#achievements" class="block px-3 py-2 text-slate-600 hover:text-accent">Achievements</a>
+                <a href="#contact" class="block px-3 py-2 text-slate-600 hover:text-accent">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="home" class="pt-16 min-h-screen flex items-center bg-gradient-to-br from-slate-50 to-blue-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-12 items-center">
+                <div class="mb-12 lg:mb-0">
+                    <div class="mb-6">
+                        <span class="inline-block px-4 py-2 bg-accent/10 text-accent rounded-full text-sm font-medium mb-4">
+                            <i class="fas fa-code mr-2"></i>Full Stack Developer
+                        </span>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-primary mb-6 leading-tight">
+                        Hi, I'm <span class="text-accent">Istiak Abir</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed">
+                        Passionate Full Stack Developer with expertise in modern web technologies. 
+                        I build scalable applications and solve complex problems with clean, efficient code.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 bg-accent text-white font-medium rounded-lg hover:bg-blue-600 transition-colors duration-200">
+                            <i class="fas fa-envelope mr-2"></i>Get In Touch
+                        </a>
+                        <a href="#projects" class="inline-flex items-center justify-center px-6 py-3 border border-accent text-accent font-medium rounded-lg hover:bg-accent hover:text-white transition-all duration-200">
+                            <i class="fas fa-eye mr-2"></i>View Projects
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="lg:text-center">
+                    <div class="relative inline-block">
+                        <div class="w-80 h-80 mx-auto relative">
+                            <!-- Professional developer workspace background -->
+                            <div class="absolute inset-0 bg-gradient-to-r from-accent/20 to-blue-500/20 rounded-full"></div>
+                            <img src="attached_assets/WhatsApp Image 2025-07-21 at 16.14.25_0313d6f9_1753092889242.jpg" 
+                                 alt="Istiak Abir - Full Stack Developer" 
+                                 class="w-full h-full object-cover rounded-full border-4 border-white shadow-2xl relative z-10">
+                            <div class="absolute -bottom-4 -right-4 w-16 h-16 bg-emerald-500 rounded-full flex items-center justify-center text-white text-xl border-4 border-white shadow-lg z-20">
+                                <i class="fas fa-check"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">About Me</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                    Dedicated developer with a passion for creating innovative solutions and continuous learning
+                </p>
+            </div>
+            
+            <div class="lg:grid lg:grid-cols-2 lg:gap-12 items-center">
+                <div class="mb-12 lg:mb-0">
+                    <!-- Coding setup computer workspace -->
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
+                         alt="Developer workspace with multiple monitors and code" 
+                         class="rounded-xl shadow-lg w-full h-auto">
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-6">Full Stack Developer & Problem Solver</h3>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        I'm a passionate full stack developer with a strong foundation in both frontend and backend technologies. 
+                        My journey in programming has led me to master various languages and frameworks, allowing me to build 
+                        comprehensive web applications from concept to deployment.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-brain text-accent text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-2">Problem Solver</h4>
+                                <p class="text-sm text-slate-600">Strong analytical skills with ability to break down complex problems</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-emerald-500/10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-users text-emerald-500 text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-2">Team Player</h4>
+                                <p class="text-sm text-slate-600">Excellent communication skills and collaborative mindset</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-rocket text-purple-500 text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-2">Quick Learner</h4>
+                                <p class="text-sm text-slate-600">Adaptable to new technologies and frameworks</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-orange-500/10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-cogs text-orange-500 text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-2">Technical Excellence</h4>
+                                <p class="text-sm text-slate-600">Committed to writing clean, maintainable code</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About Section -->
+
+    <!-- @COMPONENT: Skills Section -->
+    <section id="skills" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Technical Skills</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                    Proficient in modern technologies and frameworks for full-stack development
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Programming Languages -->
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-code text-accent text-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary">Programming Languages</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">C</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-slate-300 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">C++</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-slate-300 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">JavaScript</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">React</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">Java</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                <div class="w-2 h-2 bg-slate-300 rounded-full"></div>
+                                <div class="w-2 h-2 bg-slate-300 rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Web Development -->
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-emerald-500/10 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-globe text-emerald-500 text-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary">Web Development</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">HTML</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">CSS</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">Tailwind CSS</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">Bootstrap</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-slate-300 rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Database -->
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-database text-purple-500 text-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary">Database Technologies</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">MySQL</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-slate-300 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">MongoDB</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-slate-300 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-600">Appwrite</span>
+                            <div class="flex space-x-1">
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                                <div class="w-2 h-2 bg-slate-300 rounded-full"></div>
+                                <div class="w-2 h-2 bg-slate-300 rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Skills Section -->
+
+    <!-- @COMPONENT: Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Featured Projects</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                    A showcase of my development work and technical capabilities
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: projects.map(project => ( -->
+                
+                <!-- Bank Management System -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden group">
+                    <!-- Professional banking interface mockup -->
+                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Modern banking interface with charts and financial data" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Bank Management System</h3>
+                        <p class="text-slate-600 mb-4 text-sm leading-relaxed">
+                            Comprehensive banking solution with account management, transaction processing, and security features.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-accent/10 text-accent text-xs rounded-full">Java</span>
+                            <span class="px-2 py-1 bg-purple-500/10 text-purple-500 text-xs rounded-full">MySQL</span>
+                            <span class="px-2 py-1 bg-emerald-500/10 text-emerald-500 text-xs rounded-full">Backend</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <button class="text-accent hover:text-blue-600 font-medium text-sm transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-1"></i>View Details
+                            </button>
+                            <button class="text-slate-500 hover:text-slate-700 transition-colors duration-200">
+                                <i class="fab fa-github text-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blood Management System -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden group">
+                    <!-- Medical healthcare dashboard -->
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Healthcare dashboard with medical charts and patient data" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Blood Management System</h3>
+                        <p class="text-slate-600 mb-4 text-sm leading-relaxed">
+                            Healthcare platform for managing blood donations, inventory tracking, and donor coordination.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-accent/10 text-accent text-xs rounded-full">React</span>
+                            <span class="px-2 py-1 bg-purple-500/10 text-purple-500 text-xs rounded-full">MongoDB</span>
+                            <span class="px-2 py-1 bg-emerald-500/10 text-emerald-500 text-xs rounded-full">Full Stack</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <button class="text-accent hover:text-blue-600 font-medium text-sm transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-1"></i>View Details
+                            </button>
+                            <button class="text-slate-500 hover:text-slate-700 transition-colors duration-200">
+                                <i class="fab fa-github text-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hotel Reservation Website -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden group">
+                    <!-- Luxury hotel lobby -->
+                    <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Elegant hotel lobby with modern design and comfortable seating" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Hotel Reservation Website</h3>
+                        <p class="text-slate-600 mb-4 text-sm leading-relaxed">
+                            Modern booking platform with room management, availability tracking, and payment processing.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-accent/10 text-accent text-xs rounded-full">JavaScript</span>
+                            <span class="px-2 py-1 bg-emerald-500/10 text-emerald-500 text-xs rounded-full">HTML/CSS</span>
+                            <span class="px-2 py-1 bg-orange-500/10 text-orange-500 text-xs rounded-full">Frontend</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <button class="text-accent hover:text-blue-600 font-medium text-sm transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-1"></i>View Details
+                            </button>
+                            <button class="text-slate-500 hover:text-slate-700 transition-colors duration-200">
+                                <i class="fab fa-github text-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quiz App -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden group">
+                    <!-- Interactive quiz interface -->
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Interactive quiz interface on laptop screen with colorful buttons" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Interactive Quiz App</h3>
+                        <p class="text-slate-600 mb-4 text-sm leading-relaxed">
+                            Dynamic quiz application with multiple categories, scoring system, and progress tracking.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-accent/10 text-accent text-xs rounded-full">React</span>
+                            <span class="px-2 py-1 bg-emerald-500/10 text-emerald-500 text-xs rounded-full">JavaScript</span>
+                            <span class="px-2 py-1 bg-purple-500/10 text-purple-500 text-xs rounded-full">Interactive</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <button class="text-accent hover:text-blue-600 font-medium text-sm transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-1"></i>View Details
+                            </button>
+                            <button class="text-slate-500 hover:text-slate-700 transition-colors duration-200">
+                                <i class="fab fa-github text-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Weather Web App -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden group">
+                    <!-- Weather app interface with forecast -->
+                    <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Weather forecast interface showing sunny skies and temperature data" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Weather Web App</h3>
+                        <p class="text-slate-600 mb-4 text-sm leading-relaxed">
+                            Real-time weather application with location search, forecasts, and interactive maps.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-accent/10 text-accent text-xs rounded-full">JavaScript</span>
+                            <span class="px-2 py-1 bg-orange-500/10 text-orange-500 text-xs rounded-full">API</span>
+                            <span class="px-2 py-1 bg-emerald-500/10 text-emerald-500 text-xs rounded-full">Web App</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <button class="text-accent hover:text-blue-600 font-medium text-sm transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-1"></i>View Details
+                            </button>
+                            <button class="text-slate-500 hover:text-slate-700 transition-colors duration-200">
+                                <i class="fab fa-github text-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Real Estate App -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden group">
+                    <!-- Modern real estate property listing -->
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Modern house exterior with beautiful architecture and landscaping" 
+                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Real Estate App</h3>
+                        <p class="text-slate-600 mb-4 text-sm leading-relaxed">
+                            Property listing platform with search filters, virtual tours, and agent connectivity.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-accent/10 text-accent text-xs rounded-full">React</span>
+                            <span class="px-2 py-1 bg-purple-500/10 text-purple-500 text-xs rounded-full">Appwrite</span>
+                            <span class="px-2 py-1 bg-emerald-500/10 text-emerald-500 text-xs rounded-full">Full Stack</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <button class="text-accent hover:text-blue-600 font-medium text-sm transition-colors duration-200">
+                                <i class="fas fa-external-link-alt mr-1"></i>View Details
+                            </button>
+                            <button class="text-slate-500 hover:text-slate-700 transition-colors duration-200">
+                                <i class="fab fa-github text-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="inline-flex items-center px-6 py-3 border border-accent text-accent font-medium rounded-lg hover:bg-accent hover:text-white transition-all duration-200">
+                    <i class="fab fa-github mr-2"></i>View All Projects on GitHub
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Projects Section -->
+
+    <!-- @COMPONENT: Achievements Section -->
+    <section id="achievements" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Achievements & Certifications</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                    Recognition and accomplishments in competitive programming and community involvement
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Programming Contest Achievements -->
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-trophy text-white text-xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-bold text-primary mb-2">Programming Contest Awards</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center">
+                                    <i class="fas fa-medal text-yellow-500 mr-2"></i>
+                                    <span class="text-slate-600">Junior Division - BUBT Inter University Programming Contest 2022</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-medal text-orange-500 mr-2"></i>
+                                    <span class="text-slate-600">Senior Division - BUBT Inter University Programming Contest 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Community Involvement -->
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 w-16 h-16 bg-gradient-to-r from-emerald-400 to-teal-500 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-users text-white text-xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-bold text-primary mb-2">Community & Leadership</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center">
+                                    <i class="fas fa-brain text-emerald-500 mr-2"></i>
+                                    <span class="text-slate-600">Brainstorming Week Participant & Award Winner</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-hiking text-teal-500 mr-2"></i>
+                                    <span class="text-slate-600">BUBT Rover Scout Group Member & Achievement Award</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Skills Badges -->
+            <div class="mt-12">
+                <h3 class="text-2xl font-bold text-primary text-center mb-8">Core Competencies</h3>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="px-4 py-2 bg-accent/10 text-accent rounded-full font-medium">
+                        <i class="fas fa-brain mr-2"></i>Problem Solving
+                    </span>
+                    <span class="px-4 py-2 bg-emerald-500/10 text-emerald-500 rounded-full font-medium">
+                        <i class="fas fa-users mr-2"></i>Team Collaboration
+                    </span>
+                    <span class="px-4 py-2 bg-purple-500/10 text-purple-500 rounded-full font-medium">
+                        <i class="fas fa-rocket mr-2"></i>Quick Learning
+                    </span>
+                    <span class="px-4 py-2 bg-orange-500/10 text-orange-500 rounded-full font-medium">
+                        <i class="fas fa-cogs mr-2"></i>Technical Excellence
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Achievements Section -->
+
+    <!-- @COMPONENT: Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-r from-primary to-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Let's Work Together</h2>
+                <p class="text-lg text-slate-300 max-w-2xl mx-auto">
+                    Ready to bring your ideas to life? Let's discuss your next project
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-6">Get In Touch</h3>
+                    <p class="text-slate-300 mb-8 leading-relaxed">
+                        I'm always interested in hearing about new opportunities and exciting projects. 
+                        Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-accent text-lg"></i>
+                            </div>
+                            <div>
+                                <p class="text-slate-300 text-sm">Email</p>
+                                <p class="text-white font-medium" data-mock="true">istiak.abir@email.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-emerald-500 text-lg"></i>
+                            </div>
+                            <div>
+                                <p class="text-slate-300 text-sm">Phone</p>
+                                <p class="text-white font-medium" data-mock="true">+880 1XXX-XXXXXX</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-purple-500 text-lg"></i>
+                            </div>
+                            <div>
+                                <p class="text-slate-300 text-sm">Location</p>
+                                <p class="text-white font-medium" data-mock="true">Dhaka, Bangladesh</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4 mt-8">
+                        <a href="#" class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-white hover:bg-accent hover:text-white transition-all duration-200">
+                            <i class="fab fa-linkedin text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-white hover:bg-accent hover:text-white transition-all duration-200">
+                            <i class="fab fa-github text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-white hover:bg-accent hover:text-white transition-all duration-200">
+                            <i class="fab fa-twitter text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-white text-sm font-medium mb-2">Name</label>
+                                <input type="text" class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" placeholder="Your Name">
+                            </div>
+                            <div>
+                                <label class="block text-white text-sm font-medium mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" placeholder="your@email.com">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-white text-sm font-medium mb-2">Subject</label>
+                            <input type="text" class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" placeholder="Project Discussion">
+                        </div>
+                        <div>
+                            <label class="block text-white text-sm font-medium mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent resize-none" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-accent text-white font-medium py-3 px-6 rounded-lg hover:bg-blue-600 transition-colors duration-200">
+                            <i class="fas fa-paper-plane mr-2"></i>Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-primary text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <p class="text-slate-400">
+                    © 2024 Istiak Abir. All rights reserved. | Built with passion and modern web technologies
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        (function() {
+            // Mobile menu toggle
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        // Close mobile menu if open
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+
+            // Active navigation highlighting
+            window.addEventListener('scroll', function() {
+                const sections = document.querySelectorAll('section[id]');
+                const navLinks = document.querySelectorAll('nav a[href^="#"]');
+                
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (scrollY >= (sectionTop - 200)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('text-accent');
+                    link.classList.add('text-slate-600');
+                    if (link.getAttribute('href').substring(1) === current) {
+                        link.classList.remove('text-slate-600');
+                        link.classList.add('text-accent');
+                    }
+                });
+            });
+
+            // Form submission (placeholder)
+            const contactForm = document.querySelector('form');
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // TODO: Implement form submission logic
+                alert('Thank you for your message! I will get back to you soon.');
+            });
+        })();
+    </script>
+</body>
+</html>
